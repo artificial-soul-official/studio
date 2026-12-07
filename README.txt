@@ -1,0 +1,1 @@
+Upload index.html, privacy.html, terms.html and style.css to the root of a public GitHub Pages repository. Review legal text and actual data handling before publication. No credentials or application source code belong in this repository. The website is informational; TikTok acceptance and domain verification are not guaranteed.
