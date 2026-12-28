@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artificialsoulstudio.com/sitemap.xml
