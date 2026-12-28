@@ -6,7 +6,7 @@ test ! -e dist && test ! -L dist || {
   echo 'dist already exists' >&2
   exit 1
 }
-set -- ATTRIBUTIONS.txt index.html index.hu.html lucide-react-0.468.0-ISC.txt outfit-OFL.txt outfit-latin-ext.woff2 outfit-latin.woff2 privacy.html privacy.hu.html style.css terms.html terms.hu.html tweakcn-Apache-2.0.txt
+set -- ATTRIBUTIONS.txt index.html index.hu.html lucide-react-0.468.0-ISC.txt outfit-OFL.txt outfit-latin-ext.woff2 outfit-latin.woff2 privacy.html privacy.hu.html robots.txt sitemap.xml style.css terms.html terms.hu.html tweakcn-Apache-2.0.txt
 for path do
   if [ ! -f "$path" ] || [ -L "$path" ]; then
     printf 'Missing or nonregular input: %s\n' "$path" >&2
