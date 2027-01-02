@@ -10,53 +10,70 @@
   <link rel="alternate" hreflang="hu" href="https://artificialsoulstudio.com/index.hu">
   <link rel="alternate" hreflang="x-default" href="https://artificialsoulstudio.com/">
   <link rel="stylesheet" href="style.css">
+  <script defer src="anchors.js"></script>
 </head>
-<body>
+<body class="landing">
   <a class="skip" href="#content">Ugrás a tartalomra</a>
-  <header class="shell">
-    <a class="brand" href="index.hu" aria-label="Artificial Soul Studio kezdőlap" aria-current="page"><span class="brand-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg></span><span class="brand-text"><strong>Artificial Soul</strong><small>STUDIO</small></span></a>
-    <nav aria-label="Fő navigáció"><a href="#capabilities">Funkciók</a><a href="#data">Integrációk</a><a href="mailto:support@artificialsoulstudio.com">Kapcsolat</a></nav>
+  <header id="top" class="shell" tabindex="-1">
+    <a class="brand" href="index.hu" aria-label="Artificial Soul Studio kezdőlap" aria-current="page"><img src="studio-mark.png" width="40" height="40" alt=""><span class="brand-text"><strong>Artificial Soul</strong><small>STUDIO</small></span></a>
+    <nav class="sections" aria-label="Fő navigáció"><a href="#capabilities">Studio</a><a href="#data" aria-label="Adatforrások"><span class="full">Adatforrások</span><span class="compact">Források</span></a><a href="#artist">Előadó</a></nav>
     <nav class="language" aria-label="Nyelv"><a href="./" lang="en" hreflang="en" aria-label="English">EN</a><a href="index.hu" lang="hu" hreflang="hu" aria-label="Magyar" aria-current="page">HU</a></nav>
   </header>
   <main id="content" tabindex="-1">
-<section class="hero shell">
-  <div class="hero-copy">
-    <h1>Több idő a zenére.<br><span>Kevesebb az ügyintézésre.</span></h1>
-    <p class="lead">Egy kreatív munkaterület a zenei katalógusodhoz, a jogaidhoz, a teljesítményadatokhoz és a jogdíjakhoz. Egy független előadó mindennapi igényeiből született.</p>
-    <a class="button" href="#capabilities">Ismerd meg a Studiót <span aria-hidden="true">↓</span></a>
-    <p class="availability">Jelenleg privát előadói munkaterület. Nyilvános regisztráció nem érhető el.</p>
-  </div>
-  <div class="hero-visual" aria-label="A Studio koncepciója: zenei katalógus, jogok, teljesítményadatok és jogdíjak egy munkaterületen">
-    <div class="art"><div class="record"><span></span></div></div>
-    <div class="visual-caption"><strong>A zenéd adatai egy helyen.</strong><span>Katalógus · Jogok · Teljesítmény · Jogdíjak</span></div>
-  </div>
-</section>
-<section class="shell section" id="capabilities">
-  <h2>Minden egy helyen a zenéd kezeléséhez</h2>
-  <p class="section-intro">Gyűjtsd össze a fontos előadói adatokat különálló táblázatok fenntartása nélkül.</p>
-  <div class="grid">
-    <article class="tile"><h3>Zenei katalógus</h3><p>Kapcsold össze a kiadványokat, a felvételváltozatokat, a borítókat, az azonosítókat és a platformcélokat. Találd meg a kiadáshoz szükséges adatokat anélkül, hogy több szolgáltatásban keresnél.</p></article>
-    <article class="tile"><h3>Jogok és regisztráció</h3><p>Hasonlítsd össze a regisztrált műveket és az ISWC-, ISRC- és UPC-adatokat. Nézd meg, mi hiányzik vagy nem egyezik, és ellenőrizd a javasolt javításokat az alkalmazásuk előtt.</p></article>
-    <article class="tile"><h3>Teljesítmény és jogdíjak</h3><p>Nézd meg a jelentett streamelési és jogdíjadatokat kiadvány és platform szerint. Kövesd a jelentési időszakokat, a késve érkező jelentéseket pedig ne kezeld valós idejű bevételként.</p></article>
-    <article class="tile"><h3>Kiadás előkészítése</h3><p>Rendszerezd a kiadványadatokat, a vizuális anyagokat és a kapcsolódó változatokat az egységesebb alkotói munka érdekében. A közzététel automatizálása nem része a jelenlegi szolgáltatásnak.</p></article>
-  </div>
-</section>
-<section id="data" class="shell section integration-section">
-  <div><h2>Kapcsolat az előadói adataiddal</h2><p class="section-intro">Használd az engedélyezett platformadatokat és az importált jelentéseket a saját katalógusod mellett.</p></div>
-  <dl class="sources">
-    <div><dt>YouTube</dt><dd>A csatorna és a videók metaadatai, leírásai, időtartamai és elérhető platformstatisztikái csak olvasásra. Az integrációval nem lehet feltölteni vagy szerkeszteni.</dd></div>
-    <div><dt>DistroKid</dt><dd>Importáld a jogdíj- és értékesítési jelentéseket a zenei szolgáltatások által közölt teljesítmény megismeréséhez.</dd></div>
-    <div><dt>Artisjus</dt><dd>Importáld a műbejelentési exportokat a jogi adatok és a műazonosítók egyeztetéséhez.</dd></div>
-  </dl>
-</section>
-<section class="shell section about">
-  <h2>Egy független előadó projektje</h2><p>Az Artificial Soul Studiót Kiss Béla, az Artificial Soul néven alkotó elektronikus zenei producer fejleszti. A projekt a zenekészítés és a kiadás adminisztrációját egyszerűsíti úgy, hogy az előadó rendelkezik az adatai és a döntései felett.</p>
-  <a href="mailto:support@artificialsoulstudio.com">Kapcsolat a projekttel</a>
-</section>
+    <section class="intro" aria-labelledby="name">
+      <img class="headphones" src="headphones-840.png" srcset="headphones-440.png 440w, headphones-840.png 840w, headphones-1680.png 1680w"
+           sizes="(max-width: 34rem) 100vw, (max-width: 64.15rem) 34rem, (max-width: 105.66rem) 53vw, 56rem" width="840" height="606" alt="" fetchpriority="high">
+      <div class="shell">
+        <div class="intro-copy">
+          <h1 id="name">Több idő a zenére. <span>Kevesebb ügyintézés.</span></h1>
+          <p class="summary">Egyetlen alkotói <span>munkatér a</span> <strong>zenei katalógusod, a jogaid, a lejátszási adataid</strong> <span>és a</span> <strong>jogdíjaid</strong> <span>kezeléséhez.</span> Egy független előadó <span>mindennapi igényei alapján készült.</span></p>
+          <a class="explore" href="#capabilities">Fedezd fel a Studiót</a>
+        </div>
+        <p class="availability">Jelenleg egyetlen előadó privát munkaterülete. Nincs nyilvános regisztráció.</p>
+      </div>
+    </section>
+    <section class="spread shell" id="capabilities" tabindex="-1" aria-labelledby="workflow">
+      <div><p class="eyebrow">A Studio belülről</p><h2 id="workflow">A felvételtől a jogdíjakig</h2></div>
+      <div class="orbit">
+        <div class="signature" aria-hidden="true"><img src="studio-mark.png" width="40" height="40" alt="">Artificial Soul<small>Studio</small></div>
+        <ol class="tracklist" role="list">
+        <li><span aria-hidden="true">01</span><div><h3>Zenei katalógus</h3><p>Béla a kiadványokhoz kapcsolhatja a felvételek különböző változatait, a borítókat és a zenei platformokra mutató linkeket.</p></div></li>
+        <li><span aria-hidden="true">02</span><div><h3>Jogok és szerzők</h3><p>Béla összeveti a műbejelentéseket az ISWC-, ISRC- és UPC-adatokkal. Módosítás előtt ellenőrzi az eltéréseket.</p></div></li>
+        <li><span aria-hidden="true">03</span><div><h3>Kiadás előkészítése</h3><p>A maszter, a borító és a megjelenéshez írt szöveg együtt nézhető át. A Studio nem tesz közzé semmit automatikusan.</p></div></li>
+        <li><span aria-hidden="true">04</span><div><h3>Lejátszások és jogdíjak</h3><p>A kimutatások kiadvány, platform és időszak szerint mutatják a lejátszásokat és a jogdíjakat. A jogdíjadatok késéssel érkezhetnek.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <div class="backdrop">
+      <picture>
+        <source type="image/avif" srcset="portrait-960.avif 960w, portrait-2160.avif 2160w" sizes="100vw">
+        <img class="portrait" src="portrait-960.jpg" srcset="portrait-960.jpg 960w, portrait-2160.jpg 2160w" sizes="100vw" width="2160" height="1440" loading="lazy" decoding="async" alt="">
+      </picture>
+    <section class="spread shell" id="data" tabindex="-1" aria-labelledby="sources">
+      <div><p class="eyebrow">Adatforrások</p><h2 id="sources">Kimutatások és promóció</h2></div>
+      <dl class="reports">
+        <div><dt><img src="youtube.png" width="36" height="36" alt="" loading="lazy">YouTube</dt><dd>Az engedéllyel elérhető csatornaadatokból kiderül, mely videók jutnak el több nézőhöz.</dd></div>
+        <div><dt><img src="distrokid.png" width="36" height="36" alt="" loading="lazy">DistroKid</dt><dd>A terjesztő CSV-kimutatásaiból összevetheted az egyes szolgáltatók eladásait és jogdíjait.</dd></div>
+        <div><dt><img src="artisjus.png" width="36" height="36" alt="" loading="lazy">Artisjus</dt><dd>Vesd össze a bejelentett művek XLS-listáját a katalógusoddal, hogy kiszűrd az eltérő műazonosítókat.</dd></div>
+        <div><dt><img src="spotify.png" width="36" height="36" alt="" loading="lazy">Spotify</dt><dd>Az exportált közönségadatokból követheted a hallgatók, a lejátszások és a követők számát.</dd></div>
+        <div><dt><img src="instagram.png" width="36" height="36" alt="" loading="lazy">Instagram</dt><dd>Párosítsd a klipet egy rövid kísérőszöveggel, majd tedd közzé te magad Reels-videóként.</dd></div>
+        <div><dt><img src="tiktok.png" width="36" height="36" alt="" loading="lazy">TikTok</dt><dd>Készíts elő egy rövid álló klipet és egy kedvcsinálót, majd oszd meg őket a TikTokon.</dd></div>
+        <div><dt><img src="facebook.png" width="36" height="36" alt="" loading="lazy">Facebook</dt><dd>Fogd össze a megjelenés hírét és a zenei linkeket egy bejegyzésben, majd oszd meg a Facebookon.</dd></div>
+      </dl>
+    </section>
+    <section class="spread shell" id="artist" tabindex="-1" aria-labelledby="producer">
+      <div><p class="eyebrow">Az előadó</p><h2 id="producer">Egy független előadó munkája</h2></div>
+      <div class="contact">
+        <p>Az Artificial Soul Studiót Kiss Béla fejleszti, aki Artificial Soul néven elektronikus zenét készít. A projekt célja, hogy egyszerűbbé tegye a zenekészítéssel és a zenei kiadványok megjelentetésével járó adminisztrációt, miközben az előadó maga rendelkezik az adatairól és maga hozza meg a döntéseit.</p>
+        <p>Egy számot keresel, vagy meghallgatnád a zenét? Írj Bélának.</p>
+        <a href="mailto:support@artificialsoulstudio.com">support@artificialsoulstudio.com</a>
+      </div>
+    </section>
+    </div>
   </main>
   <footer class="shell">
-    <span>Artificial Soul Studio</span>
-    <nav aria-label="Jogi információk"><a href="privacy.hu">Adatvédelmi tájékoztató</a><a href="terms.hu">Felhasználási feltételek</a><a href="mailto:support@artificialsoulstudio.com">Kapcsolat</a></nav>
+    <a href="#top">Vissza az oldal tetejére <span aria-hidden="true">↑</span></a>
+    <nav aria-label="Jogi információk"><a href="privacy.hu">Adatvédelmi tájékoztató</a><a href="terms.hu">Felhasználási feltételek</a></nav>
   </footer>
 </body>
 </html>

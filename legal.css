@@ -1,0 +1,51 @@
+/* Website notices only. Header spacing and language switch inherit the landing styles. */
+.legal-page header .sections { color:var(--muted-foreground) }
+.legal-page nav a[aria-current] {
+  color:var(--primary); background:none; text-decoration:underline;
+  text-decoration-thickness:2px; text-underline-offset:.45em
+}
+.legal-page main.legal {
+  width:100%; max-width:none; padding:clamp(2.5rem,5vw,5rem) max(6%,calc(50% - 23rem)) clamp(3rem,6vw,6rem);
+  background:radial-gradient(ellipse 52rem 25rem at 87% 0%,#153835,transparent 83%),linear-gradient(#121b24,var(--background) 24rem);
+  color:#d5dfe6; line-height:1.75; font-size:clamp(1rem,1.15vw,1.125rem)
+}
+.legal-page .legal h1 {
+  font-size:clamp(2rem,4.2vw,3.8rem); line-height:1.12; color:#e2ff00;
+  max-width:none; font-weight:650; letter-spacing:-.03em; text-wrap:balance
+}
+.legal-page .legal .muted {
+  color:var(--muted-foreground); margin:.95rem 0 0; padding-bottom:2rem;
+  font-size:.95rem; border-bottom:1px solid var(--border)
+}
+.legal-page .legal h2 {
+  font-size:clamp(1.35rem,2vw,1.7rem); margin:2em 0 .65em; color:var(--foreground);
+  font-weight:560; line-height:1.25; text-wrap:balance
+}
+.legal-page .legal .muted + h2 { margin-top:1.4em }
+.legal-page .legal p { margin:0 }
+.legal-page .legal p + p { margin-top:1em }
+.legal-page .legal a { color:#82e7d4; text-decoration-thickness:.08em }
+.legal-page .legal a:hover { color:var(--primary); background:none; text-decoration-thickness:.12em }
+.legal-page footer.shell { width:min(94%,96rem); color:var(--muted-foreground) }
+.legal-page footer nav { gap:.15rem .65rem }
+@media (max-width:62rem) {
+  .legal-page .sections .full { display:none }
+  .legal-page .sections .compact { display:inline }
+}
+@media (max-width:48rem) {
+  .legal-page header .brand-text { display:none }
+  .legal-page footer.shell { display:grid; justify-items:start }
+  .legal-page footer nav a { padding-inline:0 }
+}
+@media (max-width:32rem) {
+  .legal-page header .home { display:none }
+  .legal-page header nav { text-transform:none; font-size:.84rem }
+  .legal-page footer nav { display:grid; justify-items:start }
+}
+@media (max-width:23rem) {
+  .legal-page header nav { font-size:.78rem }
+}
+@media (forced-colors:active) {
+  .legal-page main.legal { background:Canvas; color:CanvasText }
+  .legal-page a:focus-visible { outline-color:Highlight }
+}
