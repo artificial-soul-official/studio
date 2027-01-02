@@ -3,7 +3,7 @@ Public website asset notices
 Claude + by Luis Llanes, published through tweakcn
 https://tweakcn.com/themes/cmdght103000n04lh3e2ae93r
 Source export SHA-256 230d1289ea1fdea9d882e8798658779863397961e2798269a400611657ce9aae.
-Selected design values adapted from the accepted Studio export into standalone light/dark CSS.
+Historical design reference for the public website.
 tweakcn project license is reproduced in tweakcn-Apache-2.0.txt.
 
 Outfit v15 by The Outfit Project Authors. Variable Latin and Latin Extended
@@ -13,5 +13,7 @@ https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJuktqUYLkn8BJ.woff2
 See outfit-OFL.txt.
 
 AudioLines SVG from Lucide React 0.468.0. See lucide-react-0.468.0-ISC.txt
-for the complete upstream licensing notice. The website retains the existing
-SVG and distributes no icon library runtime.
+for the complete upstream licensing notice for the earlier icon.
+
+Headphone artwork, portrait, Studio mark and source icons from the Artificial Soul design.
+Platform names and marks identify the services mentioned. No endorsement is implied.
